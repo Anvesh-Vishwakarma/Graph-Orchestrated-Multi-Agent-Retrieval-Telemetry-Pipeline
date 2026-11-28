@@ -57,11 +57,9 @@ A user describes their trip in natural language. A **Supervisor Agent** analyses
 
 ## 🎬 Live Demo
 
-```
-streamlit run frontend.py
-```
 
-Open `http://localhost:8501` in your browser.
+***APP LINK*** - https://graph-orchestrated-multi-agent-retrieval-telemetry-pipeline-qm.streamlit.app/ 
+
 
 ---
 
@@ -304,7 +302,7 @@ DATABASE_URL=postgresql://postgres:yourpassword@localhost:5432/langgraph_memory
 
 ## 🗄️ Database Setup
 
-Voyager AI uses **PostgreSQL** to persist conversation memory across sessions (identical to how ChatGPT remembers your threads).
+Voyager AI uses **Neon PostgreSQL** to persist conversation memory across sessions (identical to how ChatGPT remembers your threads).
 
 ### 1. Create the database
 
